@@ -1,6 +1,6 @@
 # nexus-ON-
 
-neXus Hackathon 小组的 AI 互动电影项目。这里记录《误入后室》红球版的可玩片段。
+neXus Hackathon 小组的 AI 互动电影项目。这里记录《误入后室》红球版的可玩片段和对应剧本。
 
 ## 试玩进展
 
@@ -12,3 +12,7 @@ neXus Hackathon 小组的 AI 互动电影项目。这里记录《误入后室》
 | 《那个下午》 · Level 232 无边的古董店 | 从古董店进入一段夏日回忆，沿着场景探索和互动推进。 | [那个下午](demos/that-afternoon/index.html) |
 
 网页试玩请先 [下载仓库 ZIP](https://github.com/gyzzz1212/nexus-ON-/archive/refs/heads/main.zip)，解压后用电脑上的 Chrome 打开相应的 HTML 文件。试玩可以离线进行。《阿瓦隆》目录中的 `Avalon.html` 和 `Next.html` 需放在一起，才能从第二章接入第三章。`Tomorrow.html` 是可独立开始的 Level 33 版本。
+
+## 剧本与分支
+
+[《误入后室》完整剧本与分支 · 红球版](design/backrooms-script-red-ball.docx) 包含主线、角色设定、道具和结局条件。文档含完整剧情。
